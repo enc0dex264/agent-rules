@@ -1,24 +1,28 @@
 # Aman's Universal Agent Rules (`agent-rules`)
 
-One simple, lightweight rule set that works across **Antigravity**, **Codex**, **Claude Code**, and **Cursor** so every coding session stays on track, avoids over-engineering, saves tokens, keeps progress in `PROGRESS.md`, and communicates in plain English with examples.
+One simple `AGENTS.md` file that works natively in both **Antigravity** and **Codex** so every coding session:
+- builds only what you asked for (no over-engineering),
+- saves tokens by reading first, asking early, and testing once,
+- tracks progress in `PROGRESS.md` so context is never lost,
+- asks before applying your [Material Studio UI](https://github.com/enc0dex264/material-ui) design system, and
+- explains issues and fixes in simple, plain English with examples.
 
-## What's Inside
-- `AGENTS.md` — The single source of truth read natively by Antigravity, Codex, and Cursor.
-- `CLAUDE.md` — 1-line pointer telling Claude Code to follow `AGENTS.md`.
-- `PROGRESS.template.md` — Simple progress tracker copied into new projects as `PROGRESS.md`.
-- `init.sh` — 1-command script to drop these files into any new project (or install globally).
+## Download Directly Into Any New Project (1 Command)
 
-## Quick Use on Any New Project
-
-From inside your new project folder:
+Run this inside any new project folder:
 
 ```bash
-# If you have this repo cloned locally:
-/path/to/agent-rules/init.sh .
+curl -fsSLO https://raw.githubusercontent.com/enc0dex264/agent-rules/main/AGENTS.md
 ```
 
-Or install globally for Antigravity on any Mac/PC:
+Want the starter `PROGRESS.md` tracker too?
 
 ```bash
-./init.sh --global
+curl -fsSL https://raw.githubusercontent.com/enc0dex264/agent-rules/main/PROGRESS.template.md -o PROGRESS.md
+```
+
+## Install Globally for Antigravity (On Any Mac/PC)
+
+```bash
+mkdir -p ~/.gemini/config/rules && curl -fsSL https://raw.githubusercontent.com/enc0dex264/agent-rules/main/AGENTS.md -o ~/.gemini/config/rules/agent-rules.md
 ```
